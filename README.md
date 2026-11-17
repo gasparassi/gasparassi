@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://gasparassi.github.io"><img src="https://img.shields.io/badge/Portfólio-gasparassi.github.io-1f2937?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Eder%20Gasparassi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/elias-eder-gasparassi/"><img src="https://img.shields.io/badge/LinkedIn-Eder%20Gasparassi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:gasparassi@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
 
