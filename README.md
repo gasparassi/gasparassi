@@ -1,0 +1,116 @@
+<div align="center">
+
+# Eder Gasparassi
+
+**Desenvolvedor Back-end · PHP & Laravel · Arquitetura de Software**
+
+<p>
+  <a href="https://gasparassi.github.io"><img src="https://img.shields.io/badge/Portfólio-gasparassi.github.io-1f2937?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Eder%20Gasparassi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:gasparassi@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
+
+</div>
+
+---
+
+### Sobre
+
+Desenvolvedor de software com foco em **back-end PHP e no ecossistema Laravel**, dedicado à construção de aplicações robustas, seguras e escaláveis. Atuo desde a modelagem de dados até a entrega em produção, com atenção especial a **arquitetura limpa, princípios SOLID, testes automatizados e boas práticas de segurança**.
+
+Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant**, APIs RESTful, microsserviços, painéis administrativos e integrações com serviços de terceiros, além de vivência em front-end moderno e conteinerização de ambientes.
+
+---
+
+### Competências
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <b>Back-end</b>
+      <ul>
+        <li>APIs RESTful e microsserviços</li>
+        <li>Arquitetura multi-tenant (banco e cache isolados por cliente)</li>
+        <li>Autenticação com Sanctum, PASETO e controle de acesso</li>
+        <li>Filas, jobs e processamento assíncrono (Horizon)</li>
+        <li>Comunicação em tempo real com WebSockets (Laravel Reverb)</li>
+        <li>Webhooks, gateways de pagamento e integrações fiscais (NFS-e)</li>
+      </ul>
+    </td>
+    <td valign="top" width="50%">
+      <b>Engenharia &amp; Qualidade</b>
+      <ul>
+        <li>Design Patterns, SOLID, Repository e Service Layer</li>
+        <li>Testes automatizados com PHPUnit e Pest</li>
+        <li>Análise estática (PHPStan) e padronização (Pint, PSR-12)</li>
+        <li>Modelagem de bancos relacionais e otimização de consultas</li>
+        <li>CI/CD com GitHub Actions</li>
+        <li>Ambientes conteinerizados com Docker e Nginx</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Tecnologias
+
+<div align="center">
+
+**Linguagens**
+
+<img src="https://skillicons.dev/icons?i=php,js,ts,python,dart,html,css&theme=dark" alt="Linguagens" />
+
+**Frameworks &amp; Bibliotecas**
+
+<img src="https://skillicons.dev/icons?i=laravel,vue,angular,react,nodejs,flutter,bootstrap,tailwind&theme=dark" alt="Frameworks" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Filament-FDAE4B?style=flat-square&logo=laravel&logoColor=white" alt="Filament" />
+<img src="https://img.shields.io/badge/Livewire-FB70A9?style=flat-square&logo=livewire&logoColor=white" alt="Livewire" />
+<img src="https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=vue.js&logoColor=black" alt="Pinia" />
+<img src="https://img.shields.io/badge/Pest-F472B6?style=flat-square&logo=php&logoColor=white" alt="Pest" />
+<img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" />
+
+**Bancos de Dados &amp; Cache**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis&theme=dark" alt="Bancos de dados" />
+
+**DevOps &amp; Ferramentas**
+
+<img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,githubactions,vscode&theme=dark" alt="DevOps" />
+
+</div>
+
+---
+
+### Áreas de atuação em destaque
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| **AuraLoc** | Plataforma SaaS multi-tenant para gestão de imóveis por temporada e mensal, com dashboard financeiro (ROI, payback) e alertas de vencimento. | Laravel · Redis · SQLite por tenant · Chart.js · Docker |
+| **Real-time Chat** | Aplicação de mensagens em tempo real baseada em WebSockets. | Laravel Reverb · Echo · Vue |
+| **Auth with PASETO** | API com autenticação via tokens PASETO, alternativa mais segura ao JWT. | Laravel · PASETO |
+| **Admin Panel Boilerplate** | Base para painéis administrativos SPA com gerenciamento de estado. | Laravel · Vue 3 · Pinia |
+| **MS Addresses** | Microsserviço de endereços desacoplado e conteinerizado. | Laravel · Docker · Nginx |
+| **Vehicles Tracking** | Sistema de rastreamento e gestão de veículos. | Laravel · MySQL |
+
+---
+
+### Estatísticas
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=gasparassi&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gasparassi&layout=compact&theme=github_dark&hide_border=true&langs_count=8&locale=pt-br" alt="Linguagens mais usadas" />
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>Aberto a oportunidades, parcerias e projetos desafiadores.</sub>
+
+</div>
