@@ -32,7 +32,7 @@ Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant
       <b>Back-end</b>
       <ul>
         <li>APIs RESTful e microsserviços</li>
-        <li>Arquitetura multi-tenant (banco e cache isolados por cliente)</li>
+        <li>Arquitetura multi-tenant (isolamento por <code>tenant_id</code>, cache e filas por cliente)</li>
         <li>Autenticação com Sanctum, PASETO e controle de acesso</li>
         <li>Filas, jobs e processamento assíncrono (Horizon)</li>
         <li>Comunicação em tempo real com WebSockets (Laravel Reverb)</li>
