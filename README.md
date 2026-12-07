@@ -20,6 +20,8 @@ Desenvolvedor de software com foco em **back-end PHP e no ecossistema Laravel**,
 
 Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant**, APIs RESTful, microsserviços, painéis administrativos e integrações com serviços de terceiros, além de vivência em front-end moderno e conteinerização de ambientes.
 
+📚 Atualmente cursando **Pós-graduação em Desenvolvimento Web** no **IFSULDEMINAS**.
+
 ---
 
 ### Competências
