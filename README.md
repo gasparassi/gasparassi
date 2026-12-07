@@ -87,11 +87,14 @@ Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant
 
 ---
 
-### Áreas de atuação em destaque
+### Projetos em destaque
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **AuraLoc** | Plataforma SaaS multi-tenant para gestão de imóveis por temporada e mensal, com dashboard financeiro (ROI, payback) e alertas de vencimento. | Laravel · Redis · SQLite por tenant · Chart.js · Docker |
+| [**Clinitran Exames v2**](https://github.com/gasparassi/clinitran_v2) · [demo](https://gasparassi.github.io/clinitran_v2/) | Site institucional de clínica de trânsito com 6 páginas, simulador "Qual exame eu preciso?", filtro e busca de serviços e FAQ. Inclui versão em Laravel com painel administrativo para o cliente editar cores, textos, slides, serviços e FAQ. Trabalho final do Módulo I da pós (IFSULDEMINAS). | Laravel 13 · Filament 5 · Blade · SQLite · Bootstrap 5.3 · JavaScript |
+| [**Clinitran Exames**](https://github.com/gasparassi/clinitran) · [demo](https://gasparassi.github.io/clinitran/) | Primeira versão do site, com formulário de contato persistido e área administrativa; deploy estático automatizado no GitHub Pages. | PHP 8.2 · PDO/SQLite · Composer (PSR-4) · phpdotenv · Bootstrap 5.3 · JavaScript · Pint · GitHub Actions |
+| [**ToDo App**](https://github.com/gasparassi/todo-app) | Ambiente cliente/servidor orquestrado com Docker Compose: proxy reverso Nginx, API REST em PHP-FPM e MySQL. | Docker Compose · Nginx · PHP 8.5 (FPM, PDO) · MySQL 8 · JavaScript · Bootstrap |
+| **AuraLoc** | Plataforma SaaS multi-tenant (tenant por subdomínio, isolamento por `tenant_id` com chaves estrangeiras compostas) para gestão de imóveis por temporada e mensal: proprietários, receitas e despesas com rateio por período, reformas, prestadores, inventário e documentos. Dashboard financeiro, alertas de vencimento (IPTU, condomínio, garantias) e relatórios de faturamento × meta e ROI em PDF e Excel. | Laravel 12 · PHP 8.4 · MySQL 8.4 · Redis · S3 · Blade · Bootstrap 5 · Chart.js · Vite · Docker · PHPUnit · PHPStan · GitHub Actions |
 | **Real-time Chat** | Aplicação de mensagens em tempo real baseada em WebSockets. | Laravel Reverb · Echo · Vue |
 | **Auth with PASETO** | API com autenticação via tokens PASETO, alternativa mais segura ao JWT. | Laravel · PASETO |
 | **Admin Panel Boilerplate** | Base para painéis administrativos SPA com gerenciamento de estado. | Laravel · Vue 3 · Pinia |
