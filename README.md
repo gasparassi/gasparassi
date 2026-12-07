@@ -107,8 +107,9 @@ Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gasparassi&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gasparassi&layout=compact&theme=github_dark&hide_border=true&langs_count=8&locale=pt-br" alt="Linguagens mais usadas" />
+<img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Contribuições no GitHub" />
+<img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Estatísticas do GitHub" />
+<img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Linguagens mais usadas" />
 
 </div>
 
