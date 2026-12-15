@@ -43,7 +43,7 @@ Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant
       <b>Engenharia &amp; Qualidade</b>
       <ul>
         <li>Design Patterns, SOLID, Repository e Service Layer</li>
-        <li>Testes automatizados com PHPUnit e Pest</li>
+        <li>Testes automatizados com PHPUnit</li>
         <li>Análise estática (PHPStan) e padronização (Pint, PSR-12)</li>
         <li>Modelagem de bancos relacionais e otimização de consultas</li>
         <li>CI/CD com GitHub Actions</li>
@@ -70,9 +70,7 @@ Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant
 <br/>
 
 <img src="https://img.shields.io/badge/Filament-FDAE4B?style=flat-square&logo=laravel&logoColor=white" alt="Filament" />
-<img src="https://img.shields.io/badge/Livewire-FB70A9?style=flat-square&logo=livewire&logoColor=white" alt="Livewire" />
 <img src="https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=vue.js&logoColor=black" alt="Pinia" />
-<img src="https://img.shields.io/badge/Pest-F472B6?style=flat-square&logo=php&logoColor=white" alt="Pest" />
 <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" />
 
 **Bancos de Dados &amp; Cache**
