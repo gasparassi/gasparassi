@@ -61,31 +61,25 @@ Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant
 
 **Linguagens**
 
-<img src="assets/languages.svg" alt="Linguagens" />
-
-<br/>
+<p><img src="assets/languages.svg" alt="Linguagens" /></p>
 
 **Frameworks &amp; Bibliotecas**
 
+<p>
 <img src="https://skillicons.dev/icons?i=laravel,vue,angular,nodejs,bootstrap,tailwind&theme=dark" alt="Frameworks" />
-
 <br/>
-
 <img src="https://img.shields.io/badge/Filament-FDAE4B?style=flat-square&logo=laravel&logoColor=white" alt="Filament" />
 <img src="https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=vue.js&logoColor=black" alt="Pinia" />
 <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" />
-
-<br/>
+</p>
 
 **Bancos de Dados &amp; Cache**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis&theme=dark" alt="Bancos de dados" />
-
-<br/>
+<p><img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis&theme=dark" alt="Bancos de dados" /></p>
 
 **DevOps &amp; Ferramentas**
 
-<img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,githubactions,vscode&theme=dark" alt="DevOps" />
+<p><img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,githubactions,vscode&theme=dark" alt="DevOps" /></p>
 
 </div>
 
