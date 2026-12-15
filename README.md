@@ -63,6 +63,8 @@ Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant
 
 <img src="assets/languages.svg" alt="Linguagens" />
 
+<br/>
+
 **Frameworks &amp; Bibliotecas**
 
 <img src="https://skillicons.dev/icons?i=laravel,vue,angular,nodejs,bootstrap,tailwind&theme=dark" alt="Frameworks" />
@@ -73,9 +75,13 @@ Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant
 <img src="https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=vue.js&logoColor=black" alt="Pinia" />
 <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" />
 
+<br/>
+
 **Bancos de Dados &amp; Cache**
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis&theme=dark" alt="Bancos de dados" />
+
+<br/>
 
 **DevOps &amp; Ferramentas**
 
