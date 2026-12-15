@@ -61,11 +61,11 @@ Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant
 
 **Linguagens**
 
-<img src="https://skillicons.dev/icons?i=php,js,ts,python,dart,html,css&theme=dark" alt="Linguagens" />
+<img src="https://skillicons.dev/icons?i=php,js,ts,python,html,css&theme=dark" alt="Linguagens" />
 
 **Frameworks &amp; Bibliotecas**
 
-<img src="https://skillicons.dev/icons?i=laravel,vue,angular,react,nodejs,flutter,bootstrap,tailwind&theme=dark" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=laravel,vue,angular,nodejs,bootstrap,tailwind&theme=dark" alt="Frameworks" />
 
 <br/>
 
