@@ -61,7 +61,7 @@ Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant
 
 **Linguagens**
 
-<img src="https://skillicons.dev/icons?i=php,js,ts,python,html,css&theme=dark" alt="Linguagens" />
+<img src="https://skillicons.dev/icons?i=php,js,ts,html,css&theme=dark" alt="Linguagens" />
 
 **Frameworks &amp; Bibliotecas**
 
