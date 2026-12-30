@@ -2,10 +2,10 @@
 
 # Eder Gasparassi
 
-**Desenvolvedor Back-end · PHP & Laravel · Arquitetura de Software**
+**Desenvolvedor Full-stack · PHP & Laravel · Arquitetura de Software**
 
 <p>
-  <a href="https://gasparassi.github.io"><img src="https://img.shields.io/badge/Portfólio-gasparassi.github.io-1f2937?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
+  <a href="https://gasparassi.pages.dev"><img src="https://img.shields.io/badge/Portfólio-gasparassi.pages.dev-1f2937?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/elias-eder-gasparassi/"><img src="https://img.shields.io/badge/LinkedIn-Eder%20Gasparassi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:gasparassi@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
@@ -16,9 +16,9 @@
 
 ### Sobre
 
-Desenvolvedor de software com foco em **back-end PHP e no ecossistema Laravel**, dedicado à construção de aplicações robustas, seguras e escaláveis. Atuo desde a modelagem de dados até a entrega em produção, com atenção especial a **arquitetura limpa, princípios SOLID, testes automatizados e boas práticas de segurança**.
+Desenvolvedor **full-stack especializado em PHP e Laravel**, dedicado à construção de aplicações robustas, seguras e escaláveis. Atuo desde a modelagem de dados até a entrega em produção, com atenção especial a **arquitetura limpa, princípios SOLID, testes automatizados e boas práticas de segurança**.
 
-Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant**, APIs RESTful, microsserviços, painéis administrativos e integrações com serviços de terceiros, além de vivência em front-end moderno e conteinerização de ambientes.
+Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant**, APIs RESTful, microsserviços, painéis administrativos e integrações com serviços de terceiros. Atuo do back-end ao front-end moderno, com vivência em conteinerização de ambientes.
 
 📚 Atualmente cursando **Pós-graduação em Desenvolvimento Web** no **IFSULDEMINAS**.
 
@@ -40,6 +40,19 @@ Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant
       </ul>
     </td>
     <td valign="top" width="50%">
+      <b>Front-end</b>
+      <ul>
+        <li>Aplicações SPA com Vue 3 e Pinia</li>
+        <li>Interfaces com Angular e TypeScript</li>
+        <li>Layouts responsivos com Bootstrap</li>
+        <li>Páginas renderizadas no servidor com Blade</li>
+        <li>Atualização em tempo real com Laravel Echo</li>
+        <li>Gráficos com Chart.js e build com Vite</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" colspan="2">
       <b>Engenharia &amp; Qualidade</b>
       <ul>
         <li>Design Patterns, SOLID, Repository e Service Layer</li>
@@ -66,7 +79,7 @@ Tenho experiência sólida no desenvolvimento de **plataformas SaaS multi-tenant
 **Frameworks &amp; Bibliotecas**
 
 <p>
-<img src="https://skillicons.dev/icons?i=laravel,vue,angular,nodejs,bootstrap,tailwind&theme=dark" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=laravel,vue,angular,nodejs,bootstrap,vite&theme=dark" alt="Frameworks" />
 <br/>
 <img src="https://img.shields.io/badge/Filament-FDAE4B?style=flat-square&logo=laravel&logoColor=white" alt="Filament" />
 <img src="https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=vue.js&logoColor=black" alt="Pinia" />
